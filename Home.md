@@ -30,7 +30,7 @@
 
     * [Topic 4: SQL - MySql](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-4:-SQL-(MySQL))
 
-    * [Topic 5: NoSQL - MongoDB](topic-5-nosql---mongodb-2-days)
+    * [Topic 5: NoSQL - MongoDB](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-5:-NoSQL-(MongoDB))
     
     * [Topic 6: Spring Core & REST](topic-5-spring-core--rest-3-days)
 
