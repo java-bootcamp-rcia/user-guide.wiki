@@ -1,5 +1,5 @@
-* Four weeks total.
-    * Three weeks for guided learning
+* Four weeks total:
+    * Three weeks for guided learning.
     * One week for app development. 
 
 ---
