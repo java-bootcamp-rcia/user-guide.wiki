@@ -22,7 +22,7 @@
 
     * [Topic 0: Introduction to Object Oriented Programming Concepts](https://github.com/java-bootcamp-rcia/guidelines/wiki/Topic-0:-Introduction-to-Object-Oriented-Programming-Concepts)
 
-    * [Topic 1: Maven](topic-1-maven-1-day)
+    * [Topic 1: Maven](https://github.com/java-bootcamp-rcia/guidelines/wiki/Topic-1:-Maven)
 
     * [Topic 2: Test Driven Development](topic-2-test-driven-development-2-days)
 
