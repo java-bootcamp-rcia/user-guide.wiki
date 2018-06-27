@@ -10,7 +10,7 @@
 
 5. [Performance Measurement](performance-measurement)
 
-6. [Handling advanced Developers](handling-advanced-developers)
+6. [Handling Advanced Developers](handling-advanced-developers)
 
 7. [Materials](materials)
 
@@ -18,4 +18,4 @@
 
 9. [Learning Days](learning-days)
 
-10. [Your First Project Starts Now!](your-first-project-starts-now)
+10. [Your First Project Starts Now!](https://github.com/java-bootcamp-rcia/user-guide/wiki/Your-First-Project-Starts-Now!)
