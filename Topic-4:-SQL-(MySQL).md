@@ -5,8 +5,7 @@
 
 # Extra documentation
 
-1. [Optimizaciones en MySql](http://www.arsys.info/programacion/bases-de-datos/como-optimizar-bases-de-datos-mysql/)
-
+1. [MySQL Optimizations](http://www.arsys.info/programacion/bases-de-datos/como-optimizar-bases-de-datos-mysql/)
 
 # Practice
 Do not solve the practice using JDBC, please just send us the SQL scripts.
