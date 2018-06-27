@@ -4,9 +4,7 @@ The boot camp is organized in the following way:
 
 2. The next week will be used to develop an application following a life process.
 
-3. One boot camp chat will be created for feedback and technical assistance:
-
-Every person participating in the Bootcamp is present here (students and tutors). Here is the place to ask for technical assistance!
+3. One boot camp chat will be created for feedback and technical assistance, every person participating in the Bootcamp is present here (students and tutors). Here is the place to ask for technical assistance!
 
 4. [Team play](http://www.dummies.com/how-to/content/ten-qualities-of-an-effective-team-player.html) is encouraged but the work will be evaluated per person.
 
