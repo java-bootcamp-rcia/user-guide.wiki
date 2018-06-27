@@ -28,7 +28,7 @@
 
     * [Topic 3: Services](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-3:-Services)
 
-    * [Topic 4: SQL - MySql](topic-4-sql---mysql-2-days)
+    * [Topic 4: SQL - MySql](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-4:-SQL-(MySQL))
 
     * [Topic 5: NoSQL - MongoDB](topic-5-nosql---mongodb-2-days)
     
