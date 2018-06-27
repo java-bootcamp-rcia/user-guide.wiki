@@ -1,8 +1,6 @@
 # JAVA Boot Camp
 
 ### Are you ready for it?
-  
-#### Index
 
 1. [Objective](objective)
 
