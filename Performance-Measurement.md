@@ -2,4 +2,5 @@
 
 2. Checkpoint completion after Learning stage with your assigned tutor
 
-<- [Home](../wiki)
+---
+[Home](home)
