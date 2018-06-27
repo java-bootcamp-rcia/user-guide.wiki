@@ -17,17 +17,17 @@ You will commit all your code on a daily basis when you finish your practice.
 ---
 * [Topic 0: Introduction to Object Oriented Programming Concepts](https://github.com/java-bootcamp-rcia/guidelines/wiki/Topic-0:-Introduction-to-Object-Oriented-Programming-Concepts)
 
-    * [Topic 1: Maven](https://github.com/java-bootcamp-rcia/guidelines/wiki/Topic-1:-Maven)
+* [Topic 1: Maven](https://github.com/java-bootcamp-rcia/guidelines/wiki/Topic-1:-Maven)
 
-    * [Topic 2: Test Driven Development](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-2:-Test-Driven-Development)
+* [Topic 2: Test Driven Development](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-2:-Test-Driven-Development)
 
-    * [Topic 3: Services](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-3:-Services)
+* [Topic 3: Services](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-3:-Services)
 
-    * [Topic 4: SQL - MySql](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-4:-SQL-(MySQL))
+* [Topic 4: SQL - MySql](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-4:-SQL-(MySQL))
 
-    * [Topic 5: NoSQL - MongoDB](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-5:-NoSQL-(MongoDB))
+* [Topic 5: NoSQL - MongoDB](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-5:-NoSQL-(MongoDB))
     
-    * [Topic 6: Spring Core & REST](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-6:-Spring-Core-&-REST)
+* [Topic 6: Spring Core & REST](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-6:-Spring-Core-&-REST)
 
 ---
 [Home](home)
