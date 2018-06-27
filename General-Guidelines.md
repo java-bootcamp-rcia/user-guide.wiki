@@ -14,7 +14,7 @@ Every person participating in the Bootcamp is present here (students and tutors)
 
 6. All code and documentation must be in English.
 
-7. Code must adhere to this [eclipse code formatter](../formatter.xml). See importing instructions in this [link](http://www.avajava.com/tutorials/lessons/how-do-i-share-my-code-formatting-settings-with-another-user.html?page=2).
+7. Code must adhere to this [eclipse code formatter](https://github.com/java-bootcamp-rcia/user-guide/blob/master/formatter.xml). See importing instructions in this [link](http://www.avajava.com/tutorials/lessons/how-do-i-share-my-code-formatting-settings-with-another-user.html?page=2).
 
 ---
 [Home](home)
