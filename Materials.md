@@ -8,4 +8,5 @@
 
 5. Your mentors are going to provide you a repository that you have to fork it and pull request your practice. Read [this](https://help.github.com/articles/fork-a-repo/) for fork instructions.
 
-<- [Home](../wiki)
+---
+[Home](home)
