@@ -24,7 +24,7 @@
 
     * [Topic 1: Maven](https://github.com/java-bootcamp-rcia/guidelines/wiki/Topic-1:-Maven)
 
-    * [Topic 2: Test Driven Development](topic-2-test-driven-development-2-days)
+    * [Topic 2: Test Driven Development](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-2:-Test-Driven-Development)
 
     * [Topic 3: Services](topic-3-services-2-days)
 
