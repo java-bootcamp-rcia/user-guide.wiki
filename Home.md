@@ -34,4 +34,4 @@
     
     * [Topic 6: Spring Core & REST](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-6:-Spring-Core-&-REST)
 
-10. [Your First Project Starts Now!](your-first-project-starts-now)
+10. [Your First Project Starts Now!](https://github.com/java-bootcamp-rcia/user-guide/wiki/Your-First-Project-Starts-Now!)
