@@ -26,7 +26,7 @@
 
     * [Topic 2: Test Driven Development](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-2:-Test-Driven-Development)
 
-    * [Topic 3: Services](topic-3-services-2-days)
+    * [Topic 3: Services](https://github.com/java-bootcamp-rcia/user-guide/wiki/Topic-3:-Services)
 
     * [Topic 4: SQL - MySql](topic-4-sql---mysql-2-days)
 
