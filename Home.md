@@ -12,7 +12,7 @@
 
 5. [Performance Measurement](performance-measurement)
 
-6. [Handling advanced Developers](handling-advanced-developers)
+6. [Handling Advanced Developers](handling-advanced-developers)
 
 7. [Materials](materials)
 
