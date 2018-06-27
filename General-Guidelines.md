@@ -16,4 +16,5 @@ Every person participating in the Bootcamp is present here (students and tutors)
 
 7. Code must adhere to this [eclipse code formatter](../formatter.xml). See importing instructions in this [link](http://www.avajava.com/tutorials/lessons/how-do-i-share-my-code-formatting-settings-with-another-user.html?page=2).
 
-<- [Home](../wiki)
+---
+[Home](home)
