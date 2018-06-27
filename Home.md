@@ -20,7 +20,7 @@
 
 9. [Learning Days](learning-days)
 
-    * [Topic 0: Introduction to Object Oriented Programming Concepts (OOP)](topic-0-introduction-to-object-oriented-programming-concepts-2-days)
+    * [Topic 0: Introduction to Object-Oriented Programming Concepts (OOP)](Topic-0:-Introduction-to-Object-Oriented-Programming-Concepts)
 
     * [Topic 1: Maven](topic-1-maven-1-day)
 
