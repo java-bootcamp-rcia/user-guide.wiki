@@ -15,7 +15,7 @@ Note: Do not implement JPA or ORM. Services should return in-memory data only.
 
 # Key Points
 
-2,4,7
+2,4,5
 
 # Commit
 
