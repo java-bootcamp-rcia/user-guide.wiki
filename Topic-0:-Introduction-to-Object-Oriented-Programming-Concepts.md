@@ -4,7 +4,7 @@
 
 2. Beginners: Have fun with [Introduction to Java Programming](http://www.ibm.com/developerworks/java/tutorials/j-introtojava1/). Do as much as you can.
 
-3. Explore [Design Patterns](http://www.avajava.com/tutorials/categories/design-patterns). Minimum scope: singleton, factory, abstract factory, strategy, template method, proxy, decorator, and builder.
+3. Explore [Design Patterns](https://www.tutorialspoint.com/design_pattern/). Minimum scope: singleton, factory, abstract factory, strategy, template method, proxy, decorator, and builder.
 
 # Extra documentation and Exercises
 
