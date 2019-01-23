@@ -1,5 +1,5 @@
 # Reading
-1. [How to create services in Java](http://www.makinggoodsoftware.com/2009/11/17/how-to-create-services-in-java/)
+1. [Service layer](https://patrickgoudjoako.com/2018/04/14/service-layer-patterns-of-enterprise-application-architecture/)
 
 2. [How to design a good API and why it matters](https://www.youtube.com/watch?v=aAb7hSCtvGw)
 
