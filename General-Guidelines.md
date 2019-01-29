@@ -12,7 +12,7 @@ The boot camp is organized in the following way:
 
 6. All code and documentation must be in English.
 
-7. Code must adhere to this [eclipse code formatter](https://github.com/java-bootcamp-rcia/user-guide/blob/master/formatter.xml). See importing instructions in this [link](http://www.avajava.com/tutorials/lessons/how-do-i-share-my-code-formatting-settings-with-another-user.html?page=2).
+7. Code must adhere to this [code style](https://google.github.io/styleguide/javaguide.html). See importing instructions in this [link](https://github.com/HPI-Information-Systems/Metanome/wiki/Installing-the-google-styleguide-settings-in-intellij-and-eclipse).
 
 ---
 [Home](home)
